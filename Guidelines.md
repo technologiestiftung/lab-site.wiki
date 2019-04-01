@@ -8,7 +8,7 @@ In this section you will find more and more components that should be used as a 
 
 The tooltip component is a ```div``` classed ```tooltip```. Within a ```tooltip--title``` and/or ```subtitle``` can be displayed. Data is wrapped in a ```div``` classed ```tooltip--datawrapper```. Each displayed data value is wrapped inside a ```div``` classed ```tooltip--datawrapper--row```. It has an attribute name classed ```attr``` and a value classed ```value```.
 
-Use the defined CSS classes and HTML structure to setup a consistent styling for tooltips through various projects.
+Use the defined CSS classes and HTML structure to setup a consistent styling for tooltips through various projects. The values should be coloured with the same color which is used in the visualisation for the displayed category.
 
 ```html
 <div class="tooltip">
