@@ -1,18 +1,29 @@
+### HTML structure
+
+The tooltip component is a ```div``` classed ```tooltip```. Within a ```tooltip--title``` and/or ```subtitle``` can be displayed. Data is wrapped in a ```div``` classed ```tooltip--datawrapper```. Each displayed data value is wrapped inside a ```div``` classed ```tooltip--datawrapper--row```. It has an attribute name classed ```attr``` and a value classed ```value```.
+
+Use the defined CSS classes and HTML structure to setup a consistent styling for tooltips through various projects.
+
 ```html
-.tooltip-wrapper {
-  border: 1px solid #E4E4E4;
-  background: #FCFCFC;
-  width: 145px; // set a fixed width
-  z-index: 10;
-  padding: 10px;
-  font-family: 'plex-sans', sans-serif;
-  font-size: 12px;
-  letter-spacing: .5px;
-  flex-shrink: 0;
-  display: flex;
-  flex-direction: column;
-  overflow: auto;
-  animation: .25s fadeInFromNone ease; // add a css transition to animate appearance
-  opacity: 1; 
-}
+<div class="tooltip">
+	
+	<h3 class="tooltip--title">Tooltip Title</h3>
+	<h3 class="tooltip--subtitle">Subtitle</h3>
+
+	<div class="tooltip--datawrapper">
+		<div class="tooltip--datawrapper--row">
+			<p class="attr">Data attribute</p>
+			<p class="value">25%</p>
+		</div>
+		<div class="tooltip--datawrapper--row">
+			<p class="attr">Data attribute</p>
+			<p class="value">25%</p>
+		</div>
+		<div class="tooltip--datawrapper--row">
+			<p class="attr">Data attribute</p>
+			<p class="value">25%</p>
+		</div>
+	</div>
+
+</div>
 ```
